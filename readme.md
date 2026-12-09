@@ -2,7 +2,7 @@
 
 (Exemplos com 'gitrepo')
 
-## Criar o comando personalizado (git add . + git commit -m "$1" + git push)
+## Criar o comando personalizado (sincronização do repo local e remoto em um único comando)
 
 git config --global alias.sync '!f() { git add . && (git diff --cached --quiet || git commit -m "${1:-Sincronização do projeto}") && git pull --rebase && git push; }; f'
 
