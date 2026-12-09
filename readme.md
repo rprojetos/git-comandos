@@ -4,7 +4,7 @@
 
 ## Criar o comando personalizado (git add . + git commit -m "$1" + git push)
 
-git config --global alias.sync '!f() { git add . && git commit -m "$1" && git push; }; f'
+git config --global alias.sync '!f() { git add . && git commit -m "$1" && git pull --rebase && git push && git status; }; f'
 
 uso:
 
